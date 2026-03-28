@@ -1,0 +1,60 @@
+@import url("https://fonts.googleapis.com/css?family=Lora:400,700|Roboto:300,400,500,700,900");
+@import url("components/container.css");
+@import url("components/avatar.css");
+@import url("components/button.css");
+@import url("components/banner.css");
+@import url("components/card.css");
+
+
+body {
+  font-family: 'Lora', serif;
+  font-size: 18px;
+  margin: 0px;
+}
+
+h1, h2, h3 {
+  font-family: 'Roboto', sans-serif;
+  font-weight: bold;
+}
+
+a {
+  text-decoration: none;
+}
+
+.section-contact {
+  background-color: #f4f4f4; 
+  padding: 60px 0;
+  width: 100%;
+  margin-top: 50px;
+}
+
+.text-center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  margin: 40px 0;
+}
+
+
+.btn-blue {
+  background-color: #4b6285; 
+  color: white;
+  padding: 15px 25px;
+  border-radius: 4px;
+  display: inline-block;
+  transition: opacity 0.3s;
+}
+
+.btn-blue:hover {
+  opacity: 0.8;
+  color: white;
+}
+
+
+div[data-tf-live] {
+  width: 100% !important;
+  max-width: 100% !important; 
+  min-height: 500px;
+  margin: 20px 0;
+}
